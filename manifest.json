@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "ARB Buyer",
+  "version": "1.2",
+  "description": "Start and stop automation",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://arbpay.me/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://arbpay.me/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "icons": {
+    "128": "arb.png"
+  }
+}
